@@ -1,1 +1,31 @@
-
+{
+  "motorcycles": [
+    {
+      "id": "1",
+      "name": "Wave 125i",
+      "brand": "Honda",
+      "price": 2500000,
+      "stock": 15,
+      "category": "Standard",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=400"
+    },
+    {
+      "id": "2",
+      "name": "Scoopy i",
+      "brand": "Honda",
+      "price": 3200000,
+      "stock": 8,
+      "category": "Scooter",
+      "image": ""
+    },
+    {
+      "id": "3",
+      "name": "Click 150i",
+      "brand": "Honda",
+      "price": 4500000,
+      "stock": 3,
+      "category": "Scooter",
+      "image": ""
+    }
+  ]
+}
